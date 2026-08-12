@@ -239,34 +239,7 @@ Then open the frontend in your browser:
 http://localhost:5173
 ```
 
-## 🎯 Learning Objectives
 
-This project demonstrates:
-
-* REST API fundamentals
-* CRUD operations
-* HTTP methods
-* FastAPI
-* Uvicorn
-* Pydantic
-* React
-* Vite
-* Frontend-backend communication
-* HTTP requests and responses
-* Basic client-server architecture
-
-## 🔮 Future Improvements
-
-The application can be extended with:
-
-* Database integration using PostgreSQL or MongoDB
-* User authentication
-* JWT-based authorization
-* Shopping cart functionality
-* Product search and filtering
-* Product categories
-* Admin dashboard
-* Payment integration
 
 
 
